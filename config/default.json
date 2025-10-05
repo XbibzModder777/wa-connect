@@ -1,0 +1,22 @@
+{
+  "pairing": {
+    "timeout": 300000,
+    "codeLength": 8,
+    "maxAttempts": 3
+  },
+  "security": {
+    "encryption": true,
+    "rateLimiting": true,
+    "maxLoginAttempts": 5
+  },
+  "performance": {
+    "maxRetries": 3,
+    "timeout": 30000,
+    "headless": true
+  },
+  "logging": {
+    "level": "info",
+    "file": "whatsapp-connect.log",
+    "maxSize": 10485760
+  }
+}

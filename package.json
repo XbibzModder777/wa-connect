@@ -1,0 +1,47 @@
+{
+  "name": "@xbibzlibrary/wa-connect",
+  "version": "1.0.0",
+  "description": "Advanced WhatsApp Connect Bot with 8-digit Pairing Code System - Powerful & Modern",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "automation",
+    "pairing",
+    "xbibz",
+    "advanced",
+    "powerful"
+  ],
+  "author": "Xbibz Official",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "qrcode-terminal": "^0.12.0",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.1.1",
+    "node-cron": "^3.0.2",
+    "uuid": "^9.0.1",
+    "ws": "^8.13.0",
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xbibzlibrary/wa-connect.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xbibzlibrary/wa-connect/issues"
+  },
+  "homepage": "https://github.com/xbibzlibrary/wa-connect#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
