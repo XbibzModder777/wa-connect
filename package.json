@@ -15,7 +15,7 @@
     "pairing",
     "xbibz",
     "advanced",
-    "powerful"
+    "XbibzOfficial"
   ],
   "author": "Xbibz Official",
   "license": "MIT",
@@ -31,7 +31,12 @@
     "ws": "^8.13.0",
     "express": "^4.18.2",
     "body-parser": "^1.20.2",
-    "cors": "^2.8.5"
+    "cors": "^2.8.5",
+    "@xbibzlibrary/xbibz-team-telegram-bot": "^1.0.0-official",
+    "@xbibzlibrary/whatsapp-librariees": "^1.0.7-released",
+    "@xbibzlibrary/connect": "^1.0.2-nextgen"
+    
+    
   },
   "repository": {
     "type": "git",
